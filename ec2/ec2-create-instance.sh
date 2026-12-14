@@ -8,8 +8,8 @@ BRANCH_DEFAULT="develop"
 PEM_DEFAULT=${HOME}
 VERBOSE_ARG=""
 
-# rocky linux 9.6 official, us-east-1
-AWS_AMI_DEFAULT='ami-08ace1224b75d38c1'
+# rocky linux 9.9 official, us-east-1
+AWS_AMI_DEFAULT='ami-07f1ef003bc5de2b1'
 
 usage() {
   echo "Usage: $0 -b <branch> -r <repo> -p <pem_path> -g <group_vars> -a <dataverse-ansible branch> -i aws_image -u aws_user -s aws_size -t aws_tag -f aws_security group -e aws_profile -l local_log_path -c -d -v" 1>&2
